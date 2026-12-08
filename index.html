@@ -24,7 +24,7 @@ tr:nth-child(even){background:#263449} tr.hoy{background:#1e3a8a55;outline:2px s
 .small{color:#94a3b8;font-size:.72rem}
 </style></head><body>
 <h1>🧢 Coach Pedrinchi — Santiago</h1>
-<div class="sub">Actualizado: Tue 08 Dec 2026 · 03:17</div>
+<div class="sub">Actualizado: Tue 08 Dec 2026 · 07:17</div>
 <div class="coach">
 <div class="fase">Semana 6 — 7 sep · Base + estreno Tarmac Sport</div>
 <div class="sesion">HOY · 🏃 Calidad tempo 8.2km</div>
@@ -36,12 +36,12 @@ tr:nth-child(even){background:#263449} tr.hoy{background:#1e3a8a55;outline:2px s
 <div class="race">🌊 <b>5150 Cartagena</b> · 271d</div>
 </div>
 <div class="grid">
-<div class="card"><div class="v" style="color:#f87171">32</div><div class="l">READINESS · LOW</div></div>
-<div class="card"><div class="v" style="color:#facc15">None</div><div class="l">HRV ms · None (sem None)</div></div>
+<div class="card"><div class="v" style="color:#f87171">18</div><div class="l">READINESS · POOR</div></div>
+<div class="card"><div class="v" style="color:#4ade80">54</div><div class="l">HRV ms · BALANCED (sem 62)</div></div>
 <div class="card"><div class="v">54.1</div><div class="l">VO2MAX</div></div>
-<div class="card"><div class="v">46</div><div class="l">FC REPOSO</div></div>
+<div class="card"><div class="v">45</div><div class="l">FC REPOSO</div></div>
 <div class="card"><div class="v" style="color:#4ade80">0.94</div><div class="l">CARGA AGUDA/CRÓNICA (643/686)</div></div>
-<div class="card"><div class="v">—h</div><div class="l">SUEÑO ANOCHE</div></div>
+<div class="card"><div class="v">5.7h</div><div class="l">SUEÑO ANOCHE</div></div>
 </div>
 <h2>📋 Semana vigente del plan</h2>
 <table><thead><tr><th>Día</th><th>Sesión</th><th>✅</th><th>Datos reales</th></tr></thead><tbody><tr class=''><td>Lun 7</td><td>🏃 Rodaje 9km Z2</td><td>✅</td><td class='small'>9.03km · 6:06/km · BB -12</td></tr>
@@ -80,5 +80,5 @@ const t=(s)=>({...base,plugins:{...base.plugins,title:{display:true,text:s,color
 new Chart(cg,{type:'bar',data:{labels:["25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12"],datasets:[{label:'Carga',data:[114, 278, 0, 173, 303, 0, 0, 151, 0, 102, 0, 390, 0, 0],backgroundColor:'#38bdf8'}]},options:t('💪 Carga de entrenamiento diaria (14d)')});
 new Chart(rp,{type:'line',data:{labels:["11-12 (8k)", "11-18 (10k)", "11-20 (18k)", "11-24 (8k)", "11-26 (17k)", "12-02 (9k)", "12-04 (6k)", "12-06 (21k)"],datasets:[{label:'Ritmo (seg/km)',data:[359.0, 324.0, 326.0, 355.0, 301.0, 319.0, 333.0, 279.0],borderColor:'#4ade80',yAxisID:'y',tension:.3},{label:'FC prom',data:[145.0, 155.0, 148.0, 139.0, 156.0, 145.0, 138.0, 169.0],borderColor:'#f87171',yAxisID:'y1',tension:.3}]},options:{...t('🏃 Runs ≥5km: ritmo vs FC (28d)'),scales:{...base.scales,y:{reverse:true,ticks:{color:'#4ade80',callback:(v)=>Math.floor(v/60)+':'+String(Math.round(v%60)).padStart(2,'0')}},y1:{position:'right',ticks:{color:'#f87171'},grid:{display:false}}}}});
 new Chart(vol,{type:'bar',data:{labels:["11/11\u201317/11", "18/11\u201324/11", "25/11\u201301/12", "02/12\u201308/12"],datasets:[{label:'Run km',data:[8.0, 36.5, 17.0, 36.4],backgroundColor:'#4ade80'},{label:'Bici km',data:[178.9, 67.2, 130.2, 34.5],backgroundColor:'#38bdf8'},{label:'Nado m×10⁻²',data:[48.2, 49.4, 54.8, 0.0],backgroundColor:'#a78bfa'}]},options:t('📊 Volumen semanal por disciplina (4 sem)')});
-new Chart(rec,{type:'line',data:{labels:["25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12"],datasets:[{label:'Body Battery',data:[94, 96, 100, 96, 85, 93, 85, 94, 99, 98, 96, 95, 43, 17],borderColor:'#38bdf8',tension:.3},{label:'Sueño h×10',data:[65, 72, 84, 55, 55, 75, 77, 66, 82, 59, 79, 40, 61, null],borderColor:'#a78bfa',tension:.3},{label:'FC reposo',data:[44, 43, 43, 42, 44, 44, 46, 44, 40, 40, 41, 40, 46, 46],borderColor:'#f87171',tension:.3}]},options:t('🔋 Recuperación (14d)')});
+new Chart(rec,{type:'line',data:{labels:["25/11", "26/11", "27/11", "28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12"],datasets:[{label:'Body Battery',data:[94, 96, 100, 96, 85, 93, 85, 94, 99, 98, 96, 95, 43, 69],borderColor:'#38bdf8',tension:.3},{label:'Sueño h×10',data:[65, 72, 84, 55, 55, 75, 77, 66, 82, 59, 79, 40, 61, 57],borderColor:'#a78bfa',tension:.3},{label:'FC reposo',data:[44, 43, 43, 42, 44, 44, 46, 44, 40, 40, 41, 40, 46, 45],borderColor:'#f87171',tension:.3}]},options:t('🔋 Recuperación (14d)')});
 </script></body></html>
