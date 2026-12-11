@@ -10,7 +10,7 @@ h1{font-size:1.25rem;margin:6px 0 2px} h2{font-size:1rem;color:#93c5fd;margin:18
 .coach{background:linear-gradient(135deg,#1e3a8a,#312e81);border-radius:14px;padding:16px;margin-bottom:14px}
 .coach .fase{color:#a5b4fc;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em}
 .coach .sesion{font-size:1.05rem;font-weight:600;margin:6px 0}
-.coach .reco{background:#0b112066;border-left:4px solid #f87171;padding:8px 12px;border-radius:6px;font-size:.9rem;margin-top:8px}
+.coach .reco{background:#0b112066;border-left:4px solid #4ade80;padding:8px 12px;border-radius:6px;font-size:.9rem;margin-top:8px}
 .races{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .race{background:#1e293b;border-radius:10px;padding:8px 12px;font-size:.8rem} .race b{color:#a5b4fc}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:14px}
@@ -24,11 +24,11 @@ tr:nth-child(even){background:#263449} tr.hoy{background:#1e3a8a55;outline:2px s
 .small{color:#94a3b8;font-size:.72rem}
 </style></head><body>
 <h1>🧢 Coach Pedrinchi — Santiago</h1>
-<div class="sub">Actualizado: Fri 11 Dec 2026 · 02:03</div>
+<div class="sub">Actualizado: Fri 11 Dec 2026 · 06:04</div>
 <div class="coach">
 <div class="fase">Semana 6 — 7 sep · Base + estreno Tarmac Sport</div>
 <div class="sesion">HOY · 🚴 Estreno Tarmac PR ⭐</div>
-<div class="reco">🧢 Luz roja — descanso o recuperación activa muy suave.</div>
+<div class="reco">🧢 Luz verde — sesión completa según el plan.</div>
 </div>
 <div class="races">
 <div class="race">🎯 <b>Splits 28K</b> · -33d</div>
@@ -36,12 +36,12 @@ tr:nth-child(even){background:#263449} tr.hoy{background:#1e3a8a55;outline:2px s
 <div class="race">🌊 <b>5150 Cartagena</b> · 268d</div>
 </div>
 <div class="grid">
-<div class="card"><div class="v" style="color:#f87171">—</div><div class="l">READINESS · </div></div>
-<div class="card"><div class="v" style="color:#facc15">None</div><div class="l">HRV ms · None (sem None)</div></div>
+<div class="card"><div class="v" style="color:#4ade80">96</div><div class="l">READINESS · PRIME</div></div>
+<div class="card"><div class="v" style="color:#4ade80">75</div><div class="l">HRV ms · BALANCED (sem 68)</div></div>
 <div class="card"><div class="v">54.1</div><div class="l">VO2MAX</div></div>
-<div class="card"><div class="v">—</div><div class="l">FC REPOSO</div></div>
+<div class="card"><div class="v">44</div><div class="l">FC REPOSO</div></div>
 <div class="card"><div class="v" style="color:#facc15">0.61</div><div class="l">CARGA AGUDA/CRÓNICA (406/668)</div></div>
-<div class="card"><div class="v">—h</div><div class="l">SUEÑO ANOCHE</div></div>
+<div class="card"><div class="v">4.8h</div><div class="l">SUEÑO ANOCHE</div></div>
 </div>
 <h2>📋 Semana vigente del plan</h2>
 <table><thead><tr><th>Día</th><th>Sesión</th><th>✅</th><th>Datos reales</th></tr></thead><tbody><tr class=''><td>Lun 7</td><td>🏃 Rodaje 9km Z2</td><td>✅</td><td class='small'>9.03km · 6:06/km · BB -12</td></tr>
@@ -80,5 +80,5 @@ const t=(s)=>({...base,plugins:{...base.plugins,title:{display:true,text:s,color
 new Chart(cg,{type:'bar',data:{labels:["28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12"],datasets:[{label:'Carga',data:[173, 303, 0, 0, 151, 0, 102, 0, 390, 0, 16, 0, 0, 0],backgroundColor:'#38bdf8'}]},options:t('💪 Carga de entrenamiento diaria (14d)')});
 new Chart(rp,{type:'line',data:{labels:["11-18 (10k)", "11-20 (18k)", "11-24 (8k)", "11-26 (17k)", "12-02 (9k)", "12-04 (6k)", "12-06 (21k)"],datasets:[{label:'Ritmo (seg/km)',data:[324.0, 326.0, 355.0, 301.0, 319.0, 333.0, 279.0],borderColor:'#4ade80',yAxisID:'y',tension:.3},{label:'FC prom',data:[155.0, 148.0, 139.0, 156.0, 145.0, 138.0, 169.0],borderColor:'#f87171',yAxisID:'y1',tension:.3}]},options:{...t('🏃 Runs ≥5km: ritmo vs FC (28d)'),scales:{...base.scales,y:{reverse:true,ticks:{color:'#4ade80',callback:(v)=>Math.floor(v/60)+':'+String(Math.round(v%60)).padStart(2,'0')}},y1:{position:'right',ticks:{color:'#f87171'},grid:{display:false}}}}});
 new Chart(vol,{type:'bar',data:{labels:["14/11\u201320/11", "21/11\u201327/11", "28/11\u201304/12", "05/12\u201311/12"],datasets:[{label:'Run km',data:[28.4, 25.0, 15.1, 21.3],backgroundColor:'#4ade80'},{label:'Bici km',data:[211.9, 86.4, 112.6, 0],backgroundColor:'#38bdf8'},{label:'Nado m×10⁻²',data:[48.2, 49.4, 54.8, 0.0],backgroundColor:'#a78bfa'}]},options:t('📊 Volumen semanal por disciplina (4 sem)')});
-new Chart(rec,{type:'line',data:{labels:["28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12"],datasets:[{label:'Body Battery',data:[96, 85, 93, 85, 94, 99, 98, 96, 95, 43, 69, 97, 100, null],borderColor:'#38bdf8',tension:.3},{label:'Sueño h×10',data:[55, 55, 75, 77, 66, 82, 59, 79, 40, 61, 67, 89, 55, null],borderColor:'#a78bfa',tension:.3},{label:'FC reposo',data:[42, 44, 44, 46, 44, 40, 40, 41, 40, 46, 45, 43, 42, null],borderColor:'#f87171',tension:.3}]},options:t('🔋 Recuperación (14d)')});
+new Chart(rec,{type:'line',data:{labels:["28/11", "29/11", "30/11", "01/12", "02/12", "03/12", "04/12", "05/12", "06/12", "07/12", "08/12", "09/12", "10/12", "11/12"],datasets:[{label:'Body Battery',data:[96, 85, 93, 85, 94, 99, 98, 96, 95, 43, 69, 97, 100, 88],borderColor:'#38bdf8',tension:.3},{label:'Sueño h×10',data:[55, 55, 75, 77, 66, 82, 59, 79, 40, 61, 67, 89, 73, 48],borderColor:'#a78bfa',tension:.3},{label:'FC reposo',data:[42, 44, 44, 46, 44, 40, 40, 41, 40, 46, 45, 43, 42, 44],borderColor:'#f87171',tension:.3}]},options:t('🔋 Recuperación (14d)')});
 </script></body></html>
